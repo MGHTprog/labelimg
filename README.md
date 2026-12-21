@@ -111,7 +111,7 @@ python -m py_compile labelImg.py libs/shape.py
 
 ## 许可证
 
-本项目沿用原 labelImg 项目的 MIT License，详见 [LICENSE](LICENSE)。
+上游 LabelImg 的 MIT 许可及版权声明保留在 [LICENSE](LICENSE)。仅 MGHTprog 有权授权的原创增量采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE-MITNC)，适用范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。不是整仓换证；上游、其他第三方素材及历史版本的既有授权不变。
 
 ## 致谢
 
