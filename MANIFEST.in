@@ -1,6 +1,8 @@
 include CONTRIBUTING.rst
 include HISTORY.rst
 include LICENSE
+include LICENSE-MITNC
+include LICENSE-SCOPE.md
 include README.rst
 
 include resources.qrc

@@ -269,7 +269,9 @@ Send a pull request
 
 License
 ~~~~~~~
-`Free software: MIT license <https://github.com/tzutalin/labelImg/blob/master/LICENSE>`_
+Upstream LabelImg: `MIT license <https://github.com/tzutalin/labelImg/blob/master/LICENSE>`_.
+The original MGHTprog contributions identified in `LICENSE-SCOPE.md <LICENSE-SCOPE.md>`_
+are licensed separately under `MITNC-1.0 <LICENSE-MITNC>`_.
 
 Citation: Tzutalin. LabelImg. Git code (2015). https://github.com/tzutalin/labelImg
 
@@ -291,4 +293,3 @@ Stargazers over time
 ~~~~~~~~~~~~~~~~~~~~
 
 .. image:: https://starchart.cc/tzutalin/labelImg.svg
-
